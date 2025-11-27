@@ -1,0 +1,101 @@
+section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #F1EAEA;
+}
+
+.image, .formulario{
+  width: 50vw;
+  height: 100dvh;
+}
+
+.logo{
+  width: 250px;
+}
+
+.formulario{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 420px;
+}
+
+.form-box input {
+  border: 1px solid #ccc;
+  background: #fff;
+  width: 420px;
+}
+
+.image{
+  background-image: url('/inicio.png');
+  background-size: cover;
+}
+
+input{
+  width: 300px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+button{
+  width: 100%;
+  background-color: #6D7C98;
+  color: white;
+  padding: 10px;
+  margin-top: 2opx;
+  border-radius: 6px;
+}
+
+a{
+  color: #796C77;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.logoTexto{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.mini-note {
+  font-size: 0.85rem;
+  color: #444;
+  margin-top: 12px;
+  text-align: center;
+}
+
+.link-inline {
+  color: #c0392b;
+  text-decoration: none;
+}
+
+.link-inline:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .image {
+    display: none;
+  }
+  .image, .formulario {
+    width: 100%;
+  }
+  .form-box {
+    width: 92%;
+  }
+}
